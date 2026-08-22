@@ -1,0 +1,3011 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>FitZone Gym</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVBAR
+    ========================================= -->
+
+    <nav class="navbar">
+
+        <h2>FitZone 💪</h2>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            onclick="toggleMenu()"
+        >
+            ☰
+        </button>
+
+
+        <ul id="nav-menu">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#workouts">Workouts</a>
+            </li>
+
+            <li>
+                <a href="#exercises">Exercises</a>
+            </li>
+
+            <li>
+                <a href="#tracker">Tracker</a>
+            </li>
+
+            <li>
+                <a href="#bmi">BMI</a>
+            </li>
+
+            <li>
+                <a href="#diet">Diet</a>
+            </li>
+
+            <li>
+                <a href="#faq">FAQ</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+
+            <!-- LOGIN -->
+
+            <li id="auth-nav-item">
+
+                <a
+                    id="login-link"
+                    href="#auth"
+                >
+                    Login
+                </a>
+
+            </li>
+
+
+            <!-- PROFILE -->
+
+            <li
+                id="profile-nav-item"
+                class="profile-nav"
+                hidden
+            >
+
+                <button
+                    id="profile-button"
+                    class="profile-button"
+                    type="button"
+                    onclick="toggleProfileMenu(event)"
+                >
+
+                    <span class="profile-avatar-wrap">
+
+                        <img
+                            id="profile-avatar"
+                            alt="Profile"
+                        >
+
+                        <span id="profile-initial">
+                            U
+                        </span>
+
+                    </span>
+
+
+                    <span id="profile-short-name">
+                        Account
+                    </span>
+
+                    <span class="profile-arrow">
+                        ▼
+                    </span>
+
+                </button>
+
+
+                <div
+                    id="profile-dropdown"
+                    class="profile-dropdown"
+                >
+
+                    <strong id="profile-full-name">
+                        FitZone User
+                    </strong>
+
+                    <p id="profile-email"></p>
+
+                    <button
+                        type="button"
+                        onclick="logoutUser()"
+                    >
+                        Logout
+                    </button>
+
+                </div>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- ========================================
+         HOME
+    ========================================= -->
+
+    <section id="home">
+
+        <h1>
+            Build Your Body
+        </h1>
+
+        <p>
+            Train hard. Stay strong. Become better.
+        </p>
+
+        <button
+            type="button"
+            onclick="
+                document
+                .getElementById('workouts')
+                .scrollIntoView({
+                    behavior: 'smooth'
+                })
+            "
+        >
+            Start Training
+        </button>
+
+    </section>
+
+
+
+    <!-- ========================================
+         WEEKLY WORKOUT PLAN
+    ========================================= -->
+
+    <section
+        id="workouts"
+        class="workouts"
+    >
+
+        <h2>
+            Weekly Workout Plan
+        </h2>
+
+        <p class="workout-subtitle">
+            Stay consistent. One workout at a time. 💪
+        </p>
+
+
+        <div class="workout-container">
+
+
+            <!-- MONDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 1
+                    </span>
+
+                    <span class="workout-icon">
+                        💪
+                    </span>
+
+                </div>
+
+                <h3>Monday</h3>
+
+                <p>
+                    Back + Biceps
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Monday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- TUESDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 2
+                    </span>
+
+                    <span class="workout-icon">
+                        🏋️
+                    </span>
+
+                </div>
+
+                <h3>Tuesday</h3>
+
+                <p>
+                    Chest + Triceps
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Tuesday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- WEDNESDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 3
+                    </span>
+
+                    <span class="workout-icon">
+                        🦵
+                    </span>
+
+                </div>
+
+                <h3>Wednesday</h3>
+
+                <p>
+                    Shoulders + Legs
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Wednesday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- THURSDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 4
+                    </span>
+
+                    <span class="workout-icon">
+                        🔥
+                    </span>
+
+                </div>
+
+                <h3>Thursday</h3>
+
+                <p>
+                    Chest + Triceps + Abs
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Thursday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- FRIDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 5
+                    </span>
+
+                    <span class="workout-icon">
+                        💪
+                    </span>
+
+                </div>
+
+                <h3>Friday</h3>
+
+                <p>
+                    Back + Biceps + Abs
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Friday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- SATURDAY -->
+
+            <div class="workout-card premium-workout-card">
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 6
+                    </span>
+
+                    <span class="workout-icon">
+                        🦵
+                    </span>
+
+                </div>
+
+                <h3>Saturday</h3>
+
+                <p>
+                    Legs + Forearms
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Saturday')"
+                >
+                    View Workout
+                </button>
+
+            </div>
+
+
+
+            <!-- SUNDAY -->
+
+            <div
+                class="
+                    workout-card
+                    premium-workout-card
+                    recovery-card
+                "
+            >
+
+                <div class="workout-top">
+
+                    <span class="day-badge">
+                        DAY 7
+                    </span>
+
+                    <span class="workout-icon">
+                        😴
+                    </span>
+
+                </div>
+
+                <h3>Sunday</h3>
+
+                <p>
+                    Rest & Recovery
+                </p>
+
+                <button
+                    type="button"
+                    onclick="openWorkout('Sunday')"
+                >
+                    View Recovery
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         WORKOUT POPUP
+    ========================================= -->
+
+    <div
+        id="workout-modal"
+        class="workout-modal"
+        onclick="closeWorkoutOutside(event)"
+    >
+
+        <div class="workout-modal-box">
+
+            <button
+                type="button"
+                class="workout-modal-close"
+                onclick="closeWorkout()"
+            >
+                ×
+            </button>
+
+
+            <div class="workout-modal-header">
+
+                <span
+                    id="modal-day"
+                    class="modal-day"
+                >
+                    DAY 1
+                </span>
+
+
+                <span
+                    id="modal-icon"
+                    class="modal-workout-icon"
+                >
+                    💪
+                </span>
+
+            </div>
+
+
+            <h2 id="modal-title">
+                Monday
+            </h2>
+
+
+            <p id="modal-subtitle">
+                Back + Biceps
+            </p>
+
+
+            <div id="modal-workout-content">
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================================
+         EXERCISE LIBRARY
+    ========================================= -->
+
+    <section
+        id="exercises"
+        class="exercises"
+    >
+
+        <h2>
+            Exercise Library
+        </h2>
+
+        <p class="library-subtitle">
+            Explore exercises for every muscle group.
+        </p>
+
+
+        <!-- FILTER TABS -->
+
+        <div class="exercise-tabs">
+
+            <button
+                type="button"
+                onclick="filterExercises('chest', this)"
+            >
+                Chest
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('back', this)"
+            >
+                Back
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('biceps', this)"
+            >
+                Biceps
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('triceps', this)"
+            >
+                Triceps
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('shoulders', this)"
+            >
+                Shoulders
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('legs', this)"
+            >
+                Legs
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('forearms', this)"
+            >
+                Forearms
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('abs', this)"
+            >
+                Abs
+            </button>
+
+            <button
+                type="button"
+                onclick="filterExercises('all', this)"
+            >
+                All
+            </button>
+
+        </div>
+
+
+
+        <!-- EXERCISES -->
+
+        <div
+            class="exercise-grid"
+            id="exerciseGrid"
+        >
+
+
+            <!-- ==================
+                 CHEST
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="chest"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    CHEST
+                </span>
+
+                <h3>
+                    Push Ups
+                </h3>
+
+                <p>
+                    Bodyweight exercise that works
+                    the chest, shoulders and triceps.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('pushups')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="chest"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    CHEST
+                </span>
+
+                <h3>
+                    Chest Press
+                </h3>
+
+                <p>
+                    Effective pressing exercise
+                    for developing chest strength.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('chestpress')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="chest"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    CHEST
+                </span>
+
+                <h3>
+                    Chest Fly
+                </h3>
+
+                <p>
+                    Controlled chest exercise using
+                    a smooth opening movement.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Intermediate
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('chestfly')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 BACK
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="back"
+            >
+
+                <div class="exercise-icon">
+                    🔙
+                </div>
+
+                <span class="exercise-category">
+                    BACK
+                </span>
+
+                <h3>
+                    Lat Pulldown
+                </h3>
+
+                <p>
+                    Pulling exercise that targets
+                    the upper and middle back.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('latpulldown')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="back"
+            >
+
+                <div class="exercise-icon">
+                    🔙
+                </div>
+
+                <span class="exercise-category">
+                    BACK
+                </span>
+
+                <h3>
+                    Seated Row
+                </h3>
+
+                <p>
+                    Controlled rowing movement
+                    for the back muscles.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('seatedrow')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="back"
+            >
+
+                <div class="exercise-icon">
+                    🔙
+                </div>
+
+                <span class="exercise-category">
+                    BACK
+                </span>
+
+                <h3>
+                    Back Extension
+                </h3>
+
+                <p>
+                    Exercise focused on strengthening
+                    the lower-back area.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('backextension')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 BICEPS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="biceps"
+            >
+
+                <div class="exercise-icon">
+                    💪
+                </div>
+
+                <span class="exercise-category">
+                    BICEPS
+                </span>
+
+                <h3>
+                    Biceps Curl
+                </h3>
+
+                <p>
+                    Classic controlled exercise
+                    for training the biceps.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('bicepscurl')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="biceps"
+            >
+
+                <div class="exercise-icon">
+                    💪
+                </div>
+
+                <span class="exercise-category">
+                    BICEPS
+                </span>
+
+                <h3>
+                    Hammer Curl
+                </h3>
+
+                <p>
+                    Curl variation that also trains
+                    supporting arm muscles.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('hammercurl')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="biceps"
+            >
+
+                <div class="exercise-icon">
+                    💪
+                </div>
+
+                <span class="exercise-category">
+                    BICEPS
+                </span>
+
+                <h3>
+                    Concentration Curl
+                </h3>
+
+                <p>
+                    Focused curling movement
+                    using controlled technique.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Intermediate
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('concentrationcurl')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 TRICEPS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="triceps"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    TRICEPS
+                </span>
+
+                <h3>
+                    Triceps Extension
+                </h3>
+
+                <p>
+                    Extension movement that
+                    focuses on the triceps.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('tricepsextension')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="triceps"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    TRICEPS
+                </span>
+
+                <h3>
+                    Close-Grip Push Ups
+                </h3>
+
+                <p>
+                    Push-up variation that places
+                    more emphasis on the triceps.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Intermediate
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('closegrippushups')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="triceps"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    TRICEPS
+                </span>
+
+                <h3>
+                    Triceps Kickback
+                </h3>
+
+                <p>
+                    Controlled isolation movement
+                    for the triceps.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('tricepskickback')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 SHOULDERS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="shoulders"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    SHOULDERS
+                </span>
+
+                <h3>
+                    Shoulder Press
+                </h3>
+
+                <p>
+                    Overhead pressing movement
+                    for the shoulder muscles.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('shoulderpress')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="shoulders"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    SHOULDERS
+                </span>
+
+                <h3>
+                    Lateral Raise
+                </h3>
+
+                <p>
+                    Controlled raising movement
+                    for the side shoulders.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('lateralraise')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="shoulders"
+            >
+
+                <div class="exercise-icon">
+                    🏋️
+                </div>
+
+                <span class="exercise-category">
+                    SHOULDERS
+                </span>
+
+                <h3>
+                    Front Raise
+                </h3>
+
+                <p>
+                    Raising movement focused
+                    on the front shoulders.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('frontraise')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 LEGS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="legs"
+            >
+
+                <div class="exercise-icon">
+                    🦵
+                </div>
+
+                <span class="exercise-category">
+                    LEGS
+                </span>
+
+                <h3>
+                    Squats
+                </h3>
+
+                <p>
+                    Lower-body movement for
+                    overall leg strength.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 12
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('squats')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="legs"
+            >
+
+                <div class="exercise-icon">
+                    🦵
+                </div>
+
+                <span class="exercise-category">
+                    LEGS
+                </span>
+
+                <h3>
+                    Lunges
+                </h3>
+
+                <p>
+                    Lower-body exercise that also
+                    challenges stability.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('lunges')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="legs"
+            >
+
+                <div class="exercise-icon">
+                    🦵
+                </div>
+
+                <span class="exercise-category">
+                    LEGS
+                </span>
+
+                <h3>
+                    Calf Raises
+                </h3>
+
+                <p>
+                    Controlled exercise focused
+                    on the calf muscles.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 15
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('calfraises')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 FOREARMS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="forearms"
+            >
+
+                <div class="exercise-icon">
+                    🤝
+                </div>
+
+                <span class="exercise-category">
+                    FOREARMS
+                </span>
+
+                <h3>
+                    Wrist Curls
+                </h3>
+
+                <p>
+                    Simple controlled movement
+                    for forearm strength.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 15
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('wristcurls')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="forearms"
+            >
+
+                <div class="exercise-icon">
+                    🤝
+                </div>
+
+                <span class="exercise-category">
+                    FOREARMS
+                </span>
+
+                <h3>
+                    Reverse Wrist Curls
+                </h3>
+
+                <p>
+                    Reverse curl movement for
+                    another part of the forearms.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 15
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('reversewristcurls')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="forearms"
+            >
+
+                <div class="exercise-icon">
+                    🤝
+                </div>
+
+                <span class="exercise-category">
+                    FOREARMS
+                </span>
+
+                <h3>
+                    Farmer Carry
+                </h3>
+
+                <p>
+                    Carrying exercise that challenges
+                    grip and forearm endurance.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 Rounds
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('farmercarry')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================
+                 ABS
+            =================== -->
+
+            <div
+                class="exercise-card"
+                data-muscle="abs"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    ABS
+                </span>
+
+                <h3>
+                    Plank
+                </h3>
+
+                <p>
+                    Core stability exercise using
+                    a controlled static position.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 Rounds
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('plank')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="abs"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    ABS
+                </span>
+
+                <h3>
+                    Crunches
+                </h3>
+
+                <p>
+                    Basic controlled movement
+                    for the abdominal muscles.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 15
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('crunches')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+
+
+            <div
+                class="exercise-card"
+                data-muscle="abs"
+            >
+
+                <div class="exercise-icon">
+                    🔥
+                </div>
+
+                <span class="exercise-category">
+                    ABS
+                </span>
+
+                <h3>
+                    Dead Bug
+                </h3>
+
+                <p>
+                    Controlled core movement for
+                    stability and coordination.
+                </p>
+
+                <div class="exercise-meta">
+
+                    <span>
+                        Beginner
+                    </span>
+
+                    <span>
+                        3 × 10
+                    </span>
+
+                </div>
+
+                <button
+                    class="tutorial-btn"
+                    type="button"
+                    onclick="openExercise('deadbug')"
+                >
+                    ▶ Watch Tutorial
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         EXERCISE POPUP
+    ========================================= -->
+
+    <div
+        id="exerciseModal"
+        class="exercise-modal"
+        onclick="closeExerciseOutside(event)"
+    >
+
+        <div class="exercise-modal-box">
+
+            <button
+                type="button"
+                class="exercise-close"
+                onclick="closeExercise()"
+            >
+                ×
+            </button>
+
+
+            <div class="exercise-modal-icon">
+                🏋️
+            </div>
+
+
+            <span
+                id="exerciseModalCategory"
+                class="exercise-modal-category"
+            >
+                CHEST
+            </span>
+
+
+            <h2 id="exerciseModalTitle">
+                Push Ups
+            </h2>
+
+
+            <p
+                id="exerciseModalDescription"
+                class="exercise-modal-description"
+            >
+            </p>
+
+
+            <div class="exercise-info-grid">
+
+                <div class="exercise-info-box">
+
+                    <span>
+                        LEVEL
+                    </span>
+
+                    <strong id="exerciseModalLevel">
+                        Beginner
+                    </strong>
+
+                </div>
+
+
+                <div class="exercise-info-box">
+
+                    <span>
+                        SETS & REPS
+                    </span>
+
+                    <strong id="exerciseModalReps">
+                        3 × 12
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="exercise-guide">
+
+                <h3>
+                    How to perform
+                </h3>
+
+                <div id="exerciseSteps">
+                </div>
+
+            </div>
+
+
+            <a
+                id="exerciseVideo"
+                class="exercise-video-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                ▶ Watch Video Tutorial
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================================
+         WORKOUT TRACKER
+    ========================================= -->
+
+    <section
+        id="tracker"
+        class="tracker"
+    >
+
+        <h2>
+            Workout Tracker
+        </h2>
+
+
+        <div class="tracker-container">
+
+            <label>
+
+                <input
+                    type="checkbox"
+                    onchange="updateProgress()"
+                >
+
+                Chest Workout
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="checkbox"
+                    onchange="updateProgress()"
+                >
+
+                Back Workout
+
+            </label>
+
+
+            <label>
+
+                <input
+                    type="checkbox"
+                    onchange="updateProgress()"
+                >
+
+                Leg Workout
+
+            </label>
+
+        </div>
+
+
+        <p id="progress-text">
+            Completed: 0 / 3
+        </p>
+
+
+        <div class="progress-bar">
+
+            <div id="progress-fill">
+
+                <span id="progressPercent">
+                    0%
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         BMI
+    ========================================= -->
+
+    <section
+        id="bmi"
+        class="bmi"
+    >
+
+        <h2>
+            BMI Calculator
+        </h2>
+
+
+        <label for="age">
+            Age
+        </label>
+
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter your age"
+            min="1"
+            max="120"
+        >
+
+
+        <label for="height">
+            Height (cm)
+        </label>
+
+        <input
+            type="number"
+            id="height"
+            placeholder="Enter height"
+        >
+
+
+        <label for="weight">
+            Weight (kg)
+        </label>
+
+        <input
+            type="number"
+            id="weight"
+            placeholder="Enter weight"
+        >
+
+
+        <button
+            type="button"
+            onclick="calculateBMI()"
+        >
+            Calculate BMI
+        </button>
+
+
+        <div id="bmi-result">
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         DIET
+    ========================================= -->
+
+    <section
+        id="diet"
+        class="diet"
+    >
+
+        <h2>
+            Personalized Diet Guide 🥗
+        </h2>
+
+        <p class="diet-subtitle">
+            Enter your details to create your daily meal guide.
+        </p>
+
+
+        <div class="diet-form">
+
+            <label for="diet-age">
+                Age
+            </label>
+
+            <input
+                type="number"
+                id="diet-age"
+                placeholder="Enter your age"
+                min="1"
+                max="120"
+            >
+
+
+            <label for="diet-height">
+                Height (cm)
+            </label>
+
+            <input
+                type="number"
+                id="diet-height"
+                placeholder="Enter height"
+            >
+
+
+            <label for="diet-weight">
+                Weight (kg)
+            </label>
+
+            <input
+                type="number"
+                id="diet-weight"
+                placeholder="Enter weight"
+            >
+
+
+            <label for="activity-level">
+                Activity Level
+            </label>
+
+            <select id="activity-level">
+
+                <option value="">
+                    Select activity level
+                </option>
+
+                <option value="low">
+                    Low
+                </option>
+
+                <option value="moderate">
+                    Moderate
+                </option>
+
+                <option value="high">
+                    High
+                </option>
+
+            </select>
+
+
+            <label for="food-preference">
+                Food Preference
+            </label>
+
+            <select id="food-preference">
+
+                <option value="">
+                    Select preference
+                </option>
+
+                <option value="vegetarian">
+                    Vegetarian
+                </option>
+
+                <option value="egg">
+                    Vegetarian + Eggs
+                </option>
+
+                <option value="nonveg">
+                    Non-Vegetarian
+                </option>
+
+            </select>
+
+
+            <button
+                type="button"
+                onclick="generateDiet()"
+            >
+                Generate Diet
+            </button>
+
+        </div>
+
+
+        <div id="diet-result">
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         FAQ
+    ========================================= -->
+
+    <section
+        id="faq"
+        class="faq"
+    >
+
+        <h2>
+            Frequently Asked Questions
+        </h2>
+
+        <p class="faq-subtitle">
+            Quick answers to common fitness questions.
+        </p>
+
+
+        <div class="faq-container">
+
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question"
+                    type="button"
+                    onclick="toggleFAQ(this)"
+                >
+
+                    How many days should I workout?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Your training schedule should match your
+                        experience, recovery and daily routine.
+                        Rest days are important too.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question"
+                    type="button"
+                    onclick="toggleFAQ(this)"
+                >
+
+                    Should beginners start with heavy weights?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Beginners should focus on comfortable resistance,
+                        controlled movement and proper technique first.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question"
+                    type="button"
+                    onclick="toggleFAQ(this)"
+                >
+
+                    Is diet important with exercise?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Regular balanced meals, enough fluids and
+                        adequate recovery all support an active lifestyle.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question"
+                    type="button"
+                    onclick="toggleFAQ(this)"
+                >
+
+                    Do I need rest days?
+
+                    <span>+</span>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes. Recovery is part of training and gives
+                        your body time to recover between workouts.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         CONTACT
+    ========================================= -->
+
+    <section
+        id="contact"
+        class="contact"
+    >
+
+        <h2>
+            Contact Us
+        </h2>
+
+        <p>
+            Have any questions? Get in touch with us.
+        </p>
+
+        <p>
+            📞 Phone: +91 8303804124
+        </p>
+
+        <p>
+            📧 Email: dhiraj146641@gmail.com
+        </p>
+
+
+        <form onsubmit="submitForm(event)">
+
+            <input
+                type="text"
+                placeholder="Your Name"
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+            >
+
+            <textarea
+                placeholder="Your Message"
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ========================================
+         LOGIN / SIGN UP
+    ========================================= -->
+
+    <section
+        id="auth"
+        class="auth"
+    >
+
+        <div class="auth-container">
+
+
+            <div class="auth-tabs">
+
+                <button
+                    class="auth-tab active"
+                    type="button"
+                    onclick="showAuthForm('login', this)"
+                >
+                    Login
+                </button>
+
+                <button
+                    class="auth-tab"
+                    type="button"
+                    onclick="showAuthForm('signup', this)"
+                >
+                    Sign Up
+                </button>
+
+            </div>
+
+
+
+            <!-- LOGIN -->
+
+            <div
+                id="login-form"
+                class="auth-form active"
+            >
+
+                <h2>
+                    Welcome Back 👋
+                </h2>
+
+                <p>
+                    Login to continue to FitZone.
+                </p>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email"
+                >
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                >
+
+                <button
+                    type="button"
+                    onclick="loginUser()"
+                >
+                    Login
+                </button>
+
+                <button
+                    type="button"
+                    class="google-auth-btn"
+                    onclick="googleLogin()"
+                >
+                    Continue with Google
+                </button>
+
+            </div>
+
+
+
+            <!-- SIGN UP -->
+
+            <div
+                id="signup-form"
+                class="auth-form"
+            >
+
+                <h2>
+                    Create Account 💪
+                </h2>
+
+                <p>
+                    Join FitZone and start your fitness journey.
+                </p>
+
+                <input
+                    type="text"
+                    id="signup-name"
+                    placeholder="Your Name"
+                >
+
+                <input
+                    type="email"
+                    id="signup-email"
+                    placeholder="Your Email"
+                >
+
+                <input
+                    type="password"
+                    id="signup-password"
+                    placeholder="Create Password"
+                >
+
+                <button
+                    type="button"
+                    onclick="signupUser()"
+                >
+                    Sign Up
+                </button>
+
+                <button
+                    type="button"
+                    class="google-auth-btn"
+                    onclick="googleLogin()"
+                >
+                    Sign Up with Google
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer>
+
+        <h3>
+            FitZone 💪
+        </h3>
+
+        <p>
+            Train hard. Stay strong. Become better.
+        </p>
+
+        <p>
+            © 2026 FitZone Gym. All rights reserved.
+        </p>
+
+    </footer>
+
+
+
+    <!-- BACK TO TOP -->
+
+    <button
+        id="backToTop"
+        type="button"
+        onclick="scrollToTop()"
+    >
+        ↑
+    </button>
+
+
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+
+
+    <!-- ========================================
+         FIREBASE AUTHENTICATION
+    ========================================= -->
+
+    <script type="module">
+
+        import {
+            initializeApp
+        }
+        from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+
+
+        import {
+            getAuth,
+            createUserWithEmailAndPassword,
+            signInWithEmailAndPassword,
+            updateProfile,
+            onAuthStateChanged,
+            signOut,
+            GoogleAuthProvider,
+            signInWithPopup
+        }
+        from "https://www.gstatic.com/firebasejs/12.10.0/firebase-auth.js";
+
+
+
+        const firebaseConfig = {
+
+            apiKey:
+                "AIzaSyBK_px2IcPyHQwgtkHmdvwkAkLA8wLnkTM",
+
+            authDomain:
+                "fitzone-48c07.firebaseapp.com",
+
+            projectId:
+                "fitzone-48c07",
+
+            storageBucket:
+                "fitzone-48c07.firebasestorage.app",
+
+            messagingSenderId:
+                "267994913103",
+
+            appId:
+                "1:267994913103:web:9c57a44bd4ff3f524fcd3a",
+
+            measurementId:
+                "G-FY0VSB9F2Y"
+        };
+
+
+
+        const app =
+            initializeApp(firebaseConfig);
+
+
+        const auth =
+            getAuth(app);
+
+
+        const googleProvider =
+            new GoogleAuthProvider();
+
+
+
+        function authMessage(error) {
+
+            const messages = {
+
+                "auth/invalid-email":
+                    "Please enter a valid email address.",
+
+                "auth/missing-password":
+                    "Please enter your password.",
+
+                "auth/weak-password":
+                    "Password must be at least 6 characters.",
+
+                "auth/email-already-in-use":
+                    "An account already exists with this email.",
+
+                "auth/invalid-credential":
+                    "Email or password is incorrect.",
+
+                "auth/popup-closed-by-user":
+                    "Google sign-in was cancelled.",
+
+                "auth/popup-blocked":
+                    "Your browser blocked the Google login popup.",
+
+                "auth/unauthorized-domain":
+                    "This website domain is not authorized in Firebase.",
+
+                "auth/too-many-requests":
+                    "Too many attempts. Please try again later."
+            };
+
+
+            return (
+                messages[error.code] ||
+                "Something went wrong. Please try again."
+            );
+        }
+
+
+
+        // ========================================
+        // SIGN UP
+        // ========================================
+
+        window.signupUser =
+            async function () {
+
+                const name =
+                    document
+                    .getElementById("signup-name")
+                    .value
+                    .trim();
+
+
+                const email =
+                    document
+                    .getElementById("signup-email")
+                    .value
+                    .trim();
+
+
+                const password =
+                    document
+                    .getElementById("signup-password")
+                    .value;
+
+
+                if (
+                    !name ||
+                    !email ||
+                    !password
+                ) {
+
+                    alert(
+                        "Please fill in all fields."
+                    );
+
+                    return;
+                }
+
+
+                try {
+
+                    const credential =
+                        await createUserWithEmailAndPassword(
+                            auth,
+                            email,
+                            password
+                        );
+
+
+                    await updateProfile(
+                        credential.user,
+                        {
+                            displayName: name
+                        }
+                    );
+
+
+                    document
+                        .getElementById("signup-name")
+                        .value = "";
+
+
+                    document
+                        .getElementById("signup-email")
+                        .value = "";
+
+
+                    document
+                        .getElementById("signup-password")
+                        .value = "";
+
+
+                    alert(
+                        "Account created successfully! Welcome to FitZone 💪"
+                    );
+
+
+                } catch (error) {
+
+                    alert(
+                        authMessage(error)
+                    );
+                }
+
+            };
+
+
+
+        // ========================================
+        // EMAIL LOGIN
+        // ========================================
+
+        window.loginUser =
+            async function () {
+
+                const email =
+                    document
+                    .getElementById("login-email")
+                    .value
+                    .trim();
+
+
+                const password =
+                    document
+                    .getElementById("login-password")
+                    .value;
+
+
+                if (
+                    !email ||
+                    !password
+                ) {
+
+                    alert(
+                        "Please enter your email and password."
+                    );
+
+                    return;
+                }
+
+
+                try {
+
+                    await signInWithEmailAndPassword(
+                        auth,
+                        email,
+                        password
+                    );
+
+
+                    document
+                        .getElementById("login-email")
+                        .value = "";
+
+
+                    document
+                        .getElementById("login-password")
+                        .value = "";
+
+
+                    alert(
+                        "Login successful! Welcome back to FitZone 💪"
+                    );
+
+
+                } catch (error) {
+
+                    alert(
+                        authMessage(error)
+                    );
+                }
+
+            };
+
+
+
+        // ========================================
+        // GOOGLE LOGIN
+        // ========================================
+
+        window.googleLogin =
+            async function () {
+
+                try {
+
+                    await signInWithPopup(
+                        auth,
+                        googleProvider
+                    );
+
+
+                    alert(
+                        "Google login successful! Welcome to FitZone 💪"
+                    );
+
+
+                } catch (error) {
+
+                    alert(
+                        authMessage(error)
+                    );
+                }
+
+            };
+
+
+
+        // ========================================
+        // LOGOUT
+        // ========================================
+
+        window.logoutUser =
+            async function () {
+
+                try {
+
+                    await signOut(auth);
+
+                    alert(
+                        "Logged out successfully."
+                    );
+
+
+                } catch (error) {
+
+                    alert(
+                        authMessage(error)
+                    );
+                }
+
+            };
+
+
+
+        // ========================================
+        // PROFILE UI
+        // ========================================
+
+        function updateProfileUI(user) {
+
+            const authNavItem =
+                document.getElementById(
+                    "auth-nav-item"
+                );
+
+
+            const profileNavItem =
+                document.getElementById(
+                    "profile-nav-item"
+                );
+
+
+            const authSection =
+                document.getElementById(
+                    "auth"
+                );
+
+
+            const profileAvatar =
+                document.getElementById(
+                    "profile-avatar"
+                );
+
+
+            const profileInitial =
+                document.getElementById(
+                    "profile-initial"
+                );
+
+
+            const shortName =
+                document.getElementById(
+                    "profile-short-name"
+                );
+
+
+            const fullName =
+                document.getElementById(
+                    "profile-full-name"
+                );
+
+
+            const emailText =
+                document.getElementById(
+                    "profile-email"
+                );
+
+
+
+            if (user) {
+
+                const name =
+                    user.displayName &&
+                    user.displayName.trim()
+
+                        ? user.displayName.trim()
+
+                        : "FitZone User";
+
+
+                const firstName =
+                    name.split(" ")[0];
+
+
+                authNavItem.hidden =
+                    true;
+
+
+                profileNavItem.hidden =
+                    false;
+
+
+                authSection.style.display =
+                    "none";
+
+
+                shortName.textContent =
+                    firstName;
+
+
+                fullName.textContent =
+                    name;
+
+
+                emailText.textContent =
+                    user.email || "";
+
+
+                if (user.photoURL) {
+
+                    profileAvatar.src =
+                        user.photoURL;
+
+                    profileAvatar.style.display =
+                        "block";
+
+                    profileInitial.style.display =
+                        "none";
+
+                } else {
+
+                    profileAvatar.removeAttribute(
+                        "src"
+                    );
+
+                    profileAvatar.style.display =
+                        "none";
+
+                    profileInitial.style.display =
+                        "inline-flex";
+
+                    profileInitial.textContent =
+                        firstName
+                        .charAt(0)
+                        .toUpperCase();
+
+                }
+
+
+            } else {
+
+                authNavItem.hidden =
+                    false;
+
+
+                profileNavItem.hidden =
+                    true;
+
+
+                authSection.style.display =
+                    "";
+
+
+                profileNavItem.classList.remove(
+                    "open"
+                );
+
+            }
+
+        }
+
+
+
+        // ========================================
+        // PROFILE DROPDOWN
+        // ========================================
+
+        window.toggleProfileMenu =
+            function (event) {
+
+                event.stopPropagation();
+
+
+                const profileNav =
+                    document.getElementById(
+                        "profile-nav-item"
+                    );
+
+
+                profileNav.classList.toggle(
+                    "open"
+                );
+
+            };
+
+
+
+        document.addEventListener(
+            "click",
+            function (event) {
+
+                const profileNav =
+                    document.getElementById(
+                        "profile-nav-item"
+                    );
+
+
+                if (
+                    profileNav &&
+                    !profileNav.contains(event.target)
+                ) {
+
+                    profileNav.classList.remove(
+                        "open"
+                    );
+
+                }
+
+            }
+        );
+
+
+
+        // ========================================
+        // LOGIN STATE
+        // ========================================
+
+        onAuthStateChanged(
+            auth,
+            function (user) {
+
+                updateProfileUI(user);
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
